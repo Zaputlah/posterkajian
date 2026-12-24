@@ -1,76 +1,35 @@
-﻿<div align="center">
+﻿Arsip Poster Kajian: ring cover poster berputar
 
-# ✦ ARSIP POSTER KAJIAN ✦
+<p align="center"> <a href="#ustadz-ammi-nur-baits">Ammi Nur Baits</a> <sup>1</sup> &nbsp;·&nbsp; <a href="#ustadz-firanda-andirja">Firanda Andirja</a> <sup>4</sup> &nbsp;·&nbsp; <a href="#ustadz-khalid-basalamah">Khalid Basalamah</a> <sup>3</sup> &nbsp;·&nbsp; <a href="#ustadz-muhammad-nuzul-dzikri">Muhammad Nuzul Dzikri</a> <sup>10</sup> &nbsp;·&nbsp; <a href="#ustadz-syafiq-riza-basalamah">Syafiq Riza Basalamah</a> <sup>1</sup> </p> <p align="center"><sub>Klik cover untuk memperbesar</sub></p>
+Ustadz Ammi Nur Baits
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustAmi/11-12-2026/cover-rezeki-qanaah-tawakal.png"><img src="ustAmi/11-12-2026/cover-rezeki-qanaah-tawakal.png" width="220" alt="Rezeki, Qanaah & Tawakal"></a><br><b>Rezeki, Qanaah & Tawakal</b><br><sub>11-12-2026</sub><br><br>Menyikapi kecemasan ekonomi, memahami rezeki, akhirat, syukur, dan sabar.</td> <td width="33%"></td> <td width="33%"></td> </tr> </table>
 
-**19 carousel · 5 ustadz · cover bisa diklik untuk diperbesar**
+kembali ke atas ↑
 
-</div>
+Ustadz Firanda Andirja
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustFiranda/29-10-2026/cover-yaumul-hisab.png"><img src="ustFiranda/29-10-2026/cover-yaumul-hisab.png" width="220" alt="Yaumul Hisab"></a><br><b>Yaumul Hisab</b><br><sub>29-10-2026</sub><br><br>Catatan amal, keadilan Allah, perkara yang dihisab, dan muhasabah.</td> <td width="33%" align="center" valign="top"><a href="ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png"><img src="ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png" width="220" alt="Macam-Macam Dosa dan Maksiat"></a><br><b>Macam-Macam Dosa dan Maksiat</b><br><sub>18-06-2026</sub><br><br>Dosa besar dan kecil, taubat, bidah, hak sesama, dan adab menghadapi kezaliman.</td> <td width="33%" align="center" valign="top"><a href="ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png"><img src="ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png" width="220" alt="Saat Hidup Sedang Tidak Baik-Baik Saja"></a><br><b>Saat Hidup Sedang Tidak Baik-Baik Saja</b><br><sub>21-11-2026</sub><br><br>Ujian, teladan para nabi, sabar, doa, takwa, dan husnuzan.</td> </tr> <tr> <td width="33%" align="center" valign="top"><a href="ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png"><img src="ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png" width="220" alt="Akidah dan Syubhat"></a><br><b>Akidah dan Syubhat</b><br><sub>18-09-2026</sub><br><br>Dalil akidah, batas akal, perkara gaib, tauhid, dan doa.</td> <td width="33%"></td> <td width="33%"></td> </tr> </table>
 
----
+kembali ke atas ↑
 
-## Ustadz Ammi Nur Baits
+Ustadz Khalid Basalamah
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustKhalid/15-10-2026/cover-hubungan-dengan-allah.png"><img src="ustKhalid/15-10-2026/cover-hubungan-dengan-allah.png" width="220" alt="Indahnya Menjalin Hubungan dengan Allah"></a><br><b>Indahnya Menjalin Hubungan dengan Allah</b><br><sub>15-10-2026</sub><br><br>Mengenal Allah, merenungi ciptaan, tempat bersandar, dan syukur.</td> <td width="33%" align="center" valign="top"><a href="ustKhalid/12-11-2026/cover-mengenal-allah-lewat-nikmat.png"><img src="ustKhalid/12-11-2026/cover-mengenal-allah-lewat-nikmat.png" width="220" alt="Mengenal Allah Lewat Nikmat dan Doa"></a><br><b>Mengenal Allah Lewat Nikmat dan Doa</b><br><sub>12-11-2026</sub><br><br>Tujuan ibadah, doa dan sebab, nikmat tubuh, serta tadabbur ciptaan.</td> <td width="33%" align="center" valign="top"><a href="ustKhalid/serialNabi/Nabi%20Muhammad/cover-nabi-ibrahim.png"><img src="ustKhalid/serialNabi/Nabi%20Muhammad/cover-nabi-ibrahim.png" width="220" alt="Serial Nabi: Ibrahim"></a><br><b>Serial Nabi: Ibrahim</b><br><sub>Serial Nabi</sub><br><br>Tauhid, Namrud, hijrah, Zamzam, dan Ka'bah.<br><sub><i>Nama folder “Nabi Muhammad”, isinya tentang Nabi Ibrahim.</i></sub></td> </tr> </table>
 
-<table><tr>
-<td width="50%" valign="top"><a href="ustAmi/11-12-2026/cover-rezeki-qanaah-tawakal.png"><img src="ustAmi/11-12-2026/cover-rezeki-qanaah-tawakal.png" width="120"></a><br><b><a href="ustAmi/11-12-2026/cover-rezeki-qanaah-tawakal.png">Rezeki, Qanaah & Tawakal</a></b><br><sub>11-12-2026</sub><br>Menyikapi kecemasan ekonomi, memahami rezeki, akhirat, syukur, dan sabar.</td>
-<td width="50%"></td>
-</tr></table>
+kembali ke atas ↑
 
-## Ustadz Firanda Andirja
+Ustadz Muhammad Nuzul Dzikri
+Seri Unspoken
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustNuzul/unspoken/eps-63/cover-unspoken-ep63.png"><img src="ustNuzul/unspoken/eps-63/cover-unspoken-ep63.png" width="220" alt="Episode 63 · Diam, Sabar & Luka Batin"></a><br><b>Episode 63 · Diam, Sabar & Luka Batin</b><br><sub>Unspoken</sub><br><br>Doa sebagai ikhtiar, bantuan amanah, dan pertimbangan sebelum bersuara.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/unspoken/eps-70/cover-unspoken-ep70.png"><img src="ustNuzul/unspoken/eps-70/cover-unspoken-ep70.png" width="220" alt="Episode 70 · Iri terhadap Keberhasilan Sahabat"></a><br><b>Episode 70 · Iri terhadap Keberhasilan Sahabat</b><br><sub>Unspoken</sub><br><br>Ghibthah dan hasad, lintasan hati, serta menjaga persahabatan.</td> <td width="33%"></td> </tr> </table>
+Kajian tematik & kitab
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/10-02-2025/cover-kebaikan-yang-mendekatkan.png"><img src="ustNuzul/youtubeofficial/10-02-2025/cover-kebaikan-yang-mendekatkan.png" width="220" alt="Berbuat Baik agar Dicintai Allah"></a><br><b>Berbuat Baik agar Dicintai Allah</b><br><sub>10-02-2025 · Kajian wanita · Al-Wabilush Shayyib</sub><br><br>Niat, al-abrar, berlomba dalam kebaikan, dan islah rumah tangga.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/31-08-2020/cover-kajian-wanita-seburuk-buruk-wanita.png"><img src="ustNuzul/youtubeofficial/31-08-2020/cover-kajian-wanita-seburuk-buruk-wanita.png" width="220" alt="Seburuk-Buruk Wanita"></a><br><b>Seburuk-Buruk Wanita</b><br><sub>31-08-2020 · Kajian wanita</sub><br><br>Takwa, tabarruj, rendah hati, muhasabah, dan taubat.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/12-12-2026%20(Done)/cover-kajian-ujian.png"><img src="ustNuzul/youtubeofficial/12-12-2026%20(Done)/cover-kajian-ujian.png" width="220" alt="Memaknai Ujian dan Musibah"></a><br><b>Memaknai Ujian dan Musibah</b><br><sub>12-12-2026</sub><br><br>Istirja, sabar, kelezatan iman, teladan, dan kembali kepada Allah.</td> </tr> <tr> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/14-12-2026%20(Done)/cover-zikir-kajian-wanita.png"><img src="ustNuzul/youtubeofficial/14-12-2026%20(Done)/cover-zikir-kajian-wanita.png" width="220" alt="Zikir dan Keindahan Batin"></a><br><b>Zikir dan Keindahan Batin</b><br><sub>14-12-2026 · Kajian wanita · Al-Wabilush Shayyib</sub><br><br>Zikir, nadrah, ketenangan, dan kualitas batin.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/15-12-2026/cover-cinta-kepada-allah.png"><img src="ustNuzul/youtubeofficial/15-12-2026/cover-cinta-kepada-allah.png" width="220" alt="Cinta kepada Allah & Zikir Pagi"></a><br><b>Cinta kepada Allah & Zikir Pagi</b><br><sub>15-12-2026 · Riyadhus Shaalihiin</sub><br><br>Tauhid, zikir pagi, bentuk cinta, dan menghadapi futur.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/19-12-2026/cover-kajian-sabar-musibah.png"><img src="ustNuzul/youtubeofficial/19-12-2026/cover-kajian-sabar-musibah.png" width="220" alt="Sabar, Musibah & Selawat"></a><br><b>Sabar, Musibah & Selawat</b><br><sub>19-12-2026</sub><br><br>Istirja, selawat Allah, latihan sabar, iman, dan menjaga lisan.</td> </tr> <tr> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/21-12-2026/cover-kajian-mahabbah-zikir.png"><img src="ustNuzul/youtubeofficial/21-12-2026/cover-kajian-mahabbah-zikir.png" width="220" alt="Zikir Menumbuhkan Mahabbah"></a><br><b>Zikir Menumbuhkan Mahabbah</b><br><sub>21-12-2026</sub><br><br>Zikir sebagai jalan cinta kepada Allah, roh ibadah, dan tetap beramal saat futur.</td> <td width="33%" align="center" valign="top"><a href="ustNuzul/youtubeofficial/25-10-2026/cover-kajian-hakikat-sabar.png"><img src="ustNuzul/youtubeofficial/25-10-2026/cover-kajian-hakikat-sabar.png" width="220" alt="Hakikat Sabar"></a><br><b>Hakikat Sabar</b><br><sub>25-10-2026 · Tazkiratus Sami' wal Mutakallim fii Adabil 'Alim wal Muta'allim</sub><br><br>Dua kekuatan jiwa, kapasitas sabar, bijak menilai orang, dan pintu amal.</td> <td width="33%"></td> </tr> </table>
 
-<table><tr>
-<td width="50%" valign="top"><a href="ustFiranda/29-10-2026/cover-yaumul-hisab.png"><img src="ustFiranda/29-10-2026/cover-yaumul-hisab.png" width="120"></a><br><b><a href="ustFiranda/29-10-2026/cover-yaumul-hisab.png">Yaumul Hisab</a></b><br><sub>29-10-2026</sub><br>Catatan amal, keadilan Allah, perkara yang dihisab, dan muhasabah.</td>
-<td width="50%" valign="top"><a href="ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png"><img src="ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png" width="120"></a><br><b><a href="ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png">Macam-Macam Dosa dan Maksiat</a></b><br><sub>18-06-2026</sub><br>Dosa besar dan kecil, taubat, bidah, hak sesama, dan adab menghadapi kezaliman.</td>
-</tr><tr>
-<td width="50%" valign="top"><a href="ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png"><img src="ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png" width="120"></a><br><b><a href="ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png">Saat Hidup Sedang Tidak Baik-Baik Saja</a></b><br><sub>21-11-2026</sub><br>Ujian, teladan para nabi, sabar, doa, takwa, dan husnuzan.</td>
-<td width="50%" valign="top"><a href="ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png"><img src="ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png" width="120"></a><br><b><a href="ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png">Akidah dan Syubhat</a></b><br><sub>18-09-2026</sub><br>Dalil akidah, batas akal, perkara gaib, tauhid, dan doa.</td>
-</tr></table>
+kembali ke atas ↑
 
-## Ustadz Khalid Basalamah
+Ustadz Syafiq Riza Basalamah
+<table> <tr> <td width="33%" align="center" valign="top"><a href="ustSyafiq/26-11-2026/cover-takdir-membuat-menangis.png"><img src="ustSyafiq/26-11-2026/cover-takdir-membuat-menangis.png" width="220" alt="Berbaik Sangka kepada Allah"></a><br><b>Berbaik Sangka kepada Allah</b><br><sub>26-11-2026</sub><br><br>Ujian, kisah Musa dan Khadir serta Nabi Yusuf, syukur, dan kecemasan.</td> <td width="33%"></td> <td width="33%"></td> </tr> </table>
 
-<table><tr>
-<td width="50%" valign="top"><a href="ustKhalid/15-10-2026/cover-hubungan-dengan-allah.png"><img src="ustKhalid/15-10-2026/cover-hubungan-dengan-allah.png" width="120"></a><br><b><a href="ustKhalid/15-10-2026/cover-hubungan-dengan-allah.png">Indahnya Menjalin Hubungan dengan Allah</a></b><br><sub>15-10-2026</sub><br>Mengenal Allah, merenungi ciptaan, tempat bersandar, dan syukur.</td>
-<td width="50%" valign="top"><a href="ustKhalid/12-11-2026/cover-mengenal-allah-lewat-nikmat.png"><img src="ustKhalid/12-11-2026/cover-mengenal-allah-lewat-nikmat.png" width="120"></a><br><b><a href="ustKhalid/12-11-2026/cover-mengenal-allah-lewat-nikmat.png">Mengenal Allah Lewat Nikmat dan Doa</a></b><br><sub>12-11-2026</sub><br>Tujuan ibadah, doa dan sebab, nikmat tubuh, serta tadabbur ciptaan.</td>
-</tr><tr>
-<td width="50%" valign="top"><a href="ustKhalid/serialNabi/Nabi%20Muhammad/cover-nabi-ibrahim.png"><img src="ustKhalid/serialNabi/Nabi%20Muhammad/cover-nabi-ibrahim.png" width="120"></a><br><b><a href="ustKhalid/serialNabi/Nabi%20Muhammad/cover-nabi-ibrahim.png">Serial Nabi: Ibrahim</a></b><br><sub>Serial Nabi</sub><br>Tauhid, Namrud, hijrah, Zamzam, dan Ka'bah. Folder tersimpan sebagai “Nabi Muhammad” sesuai permintaan; isi membahas Nabi Ibrahim.</td>
-<td width="50%"></td>
-</tr></table>
+kembali ke atas ↑
 
-## Ustadz Muhammad Nuzul Dzikri
-
-### Seri Unspoken
-
-<table><tr>
-<td width="50%" valign="top"><a href="ustNuzul/unspoken/eps-63/cover-unspoken-ep63.png"><img src="ustNuzul/unspoken/eps-63/cover-unspoken-ep63.png" width="120"></a><br><b><a href="ustNuzul/unspoken/eps-63/cover-unspoken-ep63.png">Episode 63 · Diam, Sabar & Luka Batin</a></b><br><sub>Unspoken</sub><br>Doa sebagai ikhtiar, bantuan amanah, dan pertimbangan sebelum bersuara.</td>
-<td width="50%" valign="top"><a href="ustNuzul/unspoken/eps-70/cover-unspoken-ep70.png"><img src="ustNuzul/unspoken/eps-70/cover-unspoken-ep70.png" width="120"></a><br><b><a href="ustNuzul/unspoken/eps-70/cover-unspoken-ep70.png">Episode 70 · Iri terhadap Keberhasilan Sahabat</a></b><br><sub>Unspoken</sub><br>Ghibthah dan hasad, lintasan hati, serta menjaga persahabatan.</td>
-</tr></table>
-
-### Kajian tematik & kitab
-
-<table><tr>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/10-02-2025/cover-kebaikan-yang-mendekatkan.png"><img src="ustNuzul/youtubeofficial/10-02-2025/cover-kebaikan-yang-mendekatkan.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/10-02-2025/cover-kebaikan-yang-mendekatkan.png">Berbuat Baik agar Dicintai Allah</a></b><br><sub>10-02-2025 · Kajian wanita · Al-Wabilush Shayyib</sub><br>Niat, al-abrar, berlomba dalam kebaikan, dan islah rumah tangga.</td>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/31-08-2020/cover-kajian-wanita-seburuk-buruk-wanita.png"><img src="ustNuzul/youtubeofficial/31-08-2020/cover-kajian-wanita-seburuk-buruk-wanita.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/31-08-2020/cover-kajian-wanita-seburuk-buruk-wanita.png">Seburuk-Buruk Wanita</a></b><br><sub>31-08-2020 · Kajian wanita</sub><br>Takwa, tabarruj, rendah hati, muhasabah, dan taubat.</td>
-</tr><tr>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/12-12-2026%20(Done)/cover-kajian-ujian.png"><img src="ustNuzul/youtubeofficial/12-12-2026%20(Done)/cover-kajian-ujian.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/12-12-2026%20(Done)/cover-kajian-ujian.png">Memaknai Ujian dan Musibah</a></b><br><sub>12-12-2026</sub><br>Istirja, sabar, kelezatan iman, teladan, dan kembali kepada Allah.</td>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/14-12-2026%20(Done)/cover-zikir-kajian-wanita.png"><img src="ustNuzul/youtubeofficial/14-12-2026%20(Done)/cover-zikir-kajian-wanita.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/14-12-2026%20(Done)/cover-zikir-kajian-wanita.png">Zikir dan Keindahan Batin</a></b><br><sub>14-12-2026 · Kajian wanita · Al-Wabilush Shayyib</sub><br>Zikir, nadrah, ketenangan, dan kualitas batin.</td>
-</tr><tr>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/15-12-2026/cover-cinta-kepada-allah.png"><img src="ustNuzul/youtubeofficial/15-12-2026/cover-cinta-kepada-allah.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/15-12-2026/cover-cinta-kepada-allah.png">Cinta kepada Allah & Zikir Pagi</a></b><br><sub>15-12-2026 · Riyadhus Shaalihiin</sub><br>Tauhid, zikir pagi, bentuk cinta, dan menghadapi futur.</td>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/19-12-2026/cover-kajian-sabar-musibah.png"><img src="ustNuzul/youtubeofficial/19-12-2026/cover-kajian-sabar-musibah.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/19-12-2026/cover-kajian-sabar-musibah.png">Sabar, Musibah & Selawat</a></b><br><sub>19-12-2026</sub><br>Istirja, selawat Allah, latihan sabar, iman, dan menjaga lisan.</td>
-</tr><tr>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/21-12-2026/cover-kajian-mahabbah-zikir.png"><img src="ustNuzul/youtubeofficial/21-12-2026/cover-kajian-mahabbah-zikir.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/21-12-2026/cover-kajian-mahabbah-zikir.png">Zikir Menumbuhkan Mahabbah</a></b><br><sub>21-12-2026</sub><br>Zikir sebagai jalan cinta kepada Allah, roh ibadah, dan tetap beramal saat futur.</td>
-<td width="50%" valign="top"><a href="ustNuzul/youtubeofficial/25-10-2026/cover-kajian-hakikat-sabar.png"><img src="ustNuzul/youtubeofficial/25-10-2026/cover-kajian-hakikat-sabar.png" width="120"></a><br><b><a href="ustNuzul/youtubeofficial/25-10-2026/cover-kajian-hakikat-sabar.png">Hakikat Sabar</a></b><br><sub>25-10-2026 · Tazkiratus Sami' wal Mutakallim fii Adabil 'Alim wal Muta'allim</sub><br>Dua kekuatan jiwa, kapasitas sabar, bijak menilai orang, dan pintu amal.</td>
-</tr></table>
-
-## Ustadz Syafiq Riza Basalamah
-
-<table><tr>
-<td width="50%" valign="top"><a href="ustSyafiq/26-11-2026/cover-takdir-membuat-menangis.png"><img src="ustSyafiq/26-11-2026/cover-takdir-membuat-menangis.png" width="120"></a><br><b><a href="ustSyafiq/26-11-2026/cover-takdir-membuat-menangis.png">Berbaik Sangka kepada Allah</a></b><br><sub>26-11-2026</sub><br>Ujian, kisah Musa dan Khadir serta Nabi Yusuf, syukur, dan kecemasan.</td>
-<td width="50%"></td>
-</tr></table>
-
----
-
-### Berkas tambahan
-
-- [Potongan Status WA](ustNuzul/youtubeofficial/cut-points-document_6134305478806610363/)
-- Sketsa Unspoken ada di subfolder `img` masing-masing episode.
-- Ukuran carousel umumnya **1080 × 1350 px**: cover, lima slide materi, dan penutup.
+Berkas tambahan
+Potongan Status WA
+Sketsa Unspoken ada di subfolder img masing-masing episode.
+Ukuran carousel umumnya 1080 × 1350 px: cover, lima slide materi, dan penutup.
