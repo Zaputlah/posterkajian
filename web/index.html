@@ -1,0 +1,69 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e7e6e1">
+  <meta name="description" content="Arsip poster kajian Islam dalam format carousel Instagram.">
+  <title>Arsip Poster Kajian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-bg"></div>
+    <p id="intro-count"></p>
+  </div>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top">Zaputlah<span>.</span></a>
+    <a href="#koleksi">Semua poster</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span>Arsip</span> <span>poster</span> <span>kajian</span></h1>
+        <p><strong id="hero-count">19</strong> kajian dari 5 ustadz, dirangkum jadi carousel. Geser kartu teratas untuk melihat yang lain, klik untuk membacanya.</p>
+      </div>
+      <div class="deck-side">
+        <div class="deck" id="deck"></div>
+        <div class="deck-bar">
+          <p id="deck-caption" aria-live="polite"><b></b><span></span></p>
+          <button type="button" id="deck-next">Geser</button>
+          <button type="button" id="deck-open" class="solid">Baca</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="koleksi" aria-labelledby="collection-title">
+      <div class="heading">
+        <h2 id="collection-title">Semua poster</h2>
+        <label class="search"><input id="search" type="search" placeholder="Cari judul, tema, atau ustadz" autocomplete="off" aria-label="Cari judul, tema, atau ustadz"><kbd>Ctrl K</kbd></label>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter berdasarkan ustadz"></div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="grid" id="poster-grid"></div>
+      <div class="empty" id="empty-state" hidden><h3>Belum ada yang cocok</h3><p>Coba kata pencarian atau ustadz yang lain.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>Disusun untuk menemani proses belajar dan mengingat kembali.</p><a href="#top">Ke atas</a></footer>
+
+  <dialog class="reader" id="poster-dialog" aria-labelledby="dialog-title">
+    <div class="reader-head">
+      <div><h2 id="dialog-title"></h2><p><span id="dialog-speaker"></span> · <span id="dialog-date"></span> · <span id="dialog-category"></span></p></div>
+      <button type="button" id="dialog-close" aria-label="Tutup">×</button>
+    </div>
+    <div class="reader-stage" id="reader-stage">
+      <button type="button" id="dialog-prev" aria-label="Slide sebelumnya">‹</button>
+      <img id="dialog-image" alt="" draggable="false">
+      <button type="button" id="dialog-next" aria-label="Slide berikutnya">›</button>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="reader-foot"><span id="dialog-position"></span><a id="open-image" target="_blank" rel="noopener">Buka gambar penuh</a></div>
+  </dialog>
+  <script src="./app.js"></script>
+</body>
+</html>
