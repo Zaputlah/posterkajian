@@ -1,10 +1,10 @@
 ﻿<p align="center">
-  <img src="readme-gallery.png" alt="Arsip Poster Kajian — 19 carousel dari 5 ustadz" width="100%">
+  <img src="readme-gallery.svg" alt="Arsip Poster Kajian — 20 carousel dari 5 ustadz" width="100%">
 </p>
 
 <p align="center"><em>Rangkuman kajian yang disusun menjadi arsip visual agar mudah dibuka kembali.</em></p>
 
-| **19** poster | **5** penceramah | **7** halaman per carousel |
+| **20** poster | **5** penceramah | **7** halaman per carousel |
 |:---:|:---:|:---:|
 
 ## Jelajahi arsip
@@ -12,7 +12,7 @@
 | Penceramah | Koleksi | Tema pilihan |
 |---|---:|---|
 | [Ammi Nur Baits](#ustadz-ammi-nur-baits) | 01 | Rezeki · Qanaah · Tawakal |
-| [Firanda Andirja](#ustadz-firanda-andirja) | 04 | Hisab · Dosa · Ujian · Akidah |
+| [Firanda Andirja](#ustadz-firanda-andirja) | 05 | Hisab · Dosa · Ujian · Akidah |
 | [Khalid Basalamah](#ustadz-khalid-basalamah) | 03 | Tauhid · Doa · Serial Nabi |
 | [Muhammad Nuzul Dzikri](#ustadz-muhammad-nuzul-dzikri) | 10 | Unspoken · Zikir · Sabar · Hati |
 | [Syafiq Riza Basalamah](#ustadz-syafiq-riza-basalamah) | 01 | Takdir · Husnuzan · Syukur |
@@ -33,7 +33,7 @@
 </details>
 
 <details id="ustadz-firanda-andirja">
-<summary><strong>02　Ustadz Firanda Andirja</strong>　·　4 koleksi　·　Hisab, dosa, ujian, dan akidah</summary>
+<summary><strong>02　Ustadz Firanda Andirja</strong>　·　5 koleksi　·　Hisab, dosa, ujian, dan akidah</summary>
 
 ![Galeri cover kajian Ustadz Firanda Andirja](readme-firanda.png)
 
@@ -43,6 +43,7 @@
 | 18-06-2026 | [Macam-Macam Dosa dan Maksiat](ustFiranda/18-06-2026/cover-kenali-dosa-bertaubat.png) |
 | 21-11-2026 | [Saat Hidup Sedang Tidak Baik-Baik Saja](ustFiranda/21-11-2026/cover-saat-hidup-tidak-baik.png) |
 | 18-09-2026 | [Akidah dan Syubhat](ustFiranda/18-09-2026/cover-menjaga-akidah-menjawab-syubhat.png) |
+| 26-12-2026 | [Keseharian Bernilai Ibadah](ustFiranda/26-12-2026/cover-keseharian-bernilai-ibadah.png) |
 
 </details>
 
@@ -108,3 +109,4 @@
 - Carousel umumnya terdiri dari **cover, lima slide materi, dan penutup** dalam ukuran 1080 × 1350 px.
 
 <p align="center"><sub>Arsip Poster Kajian · Zaputlah</sub></p>
+
